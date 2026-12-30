@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="plugin" group="system" method="upgrade">
+  <name>PLG_SYSTEM_JUSTONECX</name>
+  <author>JustOneCX</author>
+  <authorUrl>https://justonecx.com</authorUrl>
+  <copyright>Copyright (C) 2026 JustOneCX contributors.</copyright>
+  <license>GNU General Public License version 2 or later</license>
+  <version>1.0.0</version>
+  <description>PLG_SYSTEM_JUSTONECX_DESCRIPTION</description>
+  <namespace path="src">JustOneCX\Plugin\System\JustOneCX</namespace>
+  <files>
+    <folder plugin="justonecx">services</folder>
+    <folder>src</folder>
+    <filename>LICENSE</filename>
+  </files>
+  <media destination="plg_system_justonecx" folder="media">
+    <folder>js</folder>
+    <folder>css</folder>
+  </media>
+  <languages folder="language">
+    <language tag="en-GB">en-GB/plg_system_justonecx.ini</language>
+    <language tag="en-GB">en-GB/plg_system_justonecx.sys.ini</language>
+  </languages>
+  <config>
+    <fields name="params">
+      <fieldset name="basic">
+        <field name="mode" type="list" default="disabled" label="PLG_SYSTEM_JUSTONECX_MODE" description="PLG_SYSTEM_JUSTONECX_MODE_DESC">
+          <option value="disabled">PLG_SYSTEM_JUSTONECX_DISABLED</option>
+          <option value="manual">PLG_SYSTEM_JUSTONECX_MANUAL</option>
+          <option value="cmp">PLG_SYSTEM_JUSTONECX_CMP</option>
+        </field>
+        <field name="public_key" type="text" filter="string" label="PLG_SYSTEM_JUSTONECX_KEY" description="PLG_SYSTEM_JUSTONECX_KEY_DESC" />
+        <field name="allowed_host" type="text" filter="string" label="PLG_SYSTEM_JUSTONECX_HOST" description="PLG_SYSTEM_JUSTONECX_HOST_DESC" />
+        <field name="allowed_paths" type="textarea" rows="4" filter="string" label="PLG_SYSTEM_JUSTONECX_PATHS" description="PLG_SYSTEM_JUSTONECX_PATHS_DESC" />
+        <field name="notice" type="note" label="PLG_SYSTEM_JUSTONECX_NOTICE" description="PLG_SYSTEM_JUSTONECX_NOTICE_DESC" />
+      </fieldset>
+    </fields>
+  </config>
+  <updateservers>
+    <server type="extension" priority="1" name="JustOneCX">https://raw.githubusercontent.com/hasan-py/justonecx-joomla/main/update.xml</server>
+  </updateservers>
+</extension>
