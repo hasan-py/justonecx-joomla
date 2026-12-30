@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <updates>
  <update>
-  <name>JustOneCX</name>
+  <name>System - JustOneCX</name>
   <description>Consent-gated connector for public Joomla guest content pages.</description>
   <element>justonecx</element>
   <type>plugin</type>
   <folder>system</folder>
   <client>site</client>
-  <version>1.0.0</version>
+  <version>1.0.1</version>
   <infourl title="JustOneCX">https://github.com/hasan-py/justonecx-joomla</infourl>
-  <downloads><downloadurl type="full" format="zip">https://github.com/hasan-py/justonecx-joomla/releases/download/v1.0.0/justonecx-1.0.0.zip</downloadurl></downloads>
+  <downloads><downloadurl type="full" format="zip">https://github.com/hasan-py/justonecx-joomla/releases/download/v1.0.1/justonecx-1.0.1.zip</downloadurl></downloads>
   <tags><tag>stable</tag></tags>
   <maintainer>JustOneCX</maintainer>
   <maintainerurl>https://justonecx.com</maintainerurl>
   <targetplatform name="joomla" version="((5\.4)|(6\.2))" />
-  <sha256>f32189f75ef34798d1313a7d06722d0694245628bc41a164fa2ffa3f8e852e27</sha256>
-  <sha384>cf645851594bd33f8e087f23f32916e69fbc5ff841fe920dbf31faa35764034b02ccc8c1fed6cd9acd3e3caba7c99de9</sha384>
-  <sha512>fbd536eed247c58a83dcfdd715a78b5181da7abe11092ad7e17bc2a716bfa3e0a00c95c275c99faa7d528536aea236b4ef0f88e35c80f1de44914a99dd4946e8</sha512>
+  <sha256>a2b43159d942627846e934fc446e2741f00fb67b8f0fae9060568f6e64d67c69</sha256>
+  <sha384>bded4f360e5a08906a6faf1b2d14eae416ff7e3005b6a70e37518eb21c8e46f9671d50dfd3007627419e4a9253be9eb9</sha384>
+  <sha512>1cd776a7f1d1e578eaa9c3d3d552215908d6516fa8e25f1a93c36c2deebdf78a036e0c7edfb71c729bc072d4160d5476dbba3b3f91794b62796b41fb198f75a2</sha512>
   <php_minimum>8.3</php_minimum>
  </update>
 </updates>

@@ -1,5 +1,16 @@
 <?php
-/** @license GPL-2.0-or-later */
+/**
+ * @package    JustOneCX Joomla Connector
+ * @copyright  Copyright (C) 2026 JustOneCX contributors.
+ * @license    GNU General Public License version 2 or later; see LICENSE
+ * SPDX-License-Identifier: GPL-2.0-or-later
+ *
+ * This program is free software: you can redistribute it and/or modify it
+ * under the terms of the GNU General Public License as published by the
+ * Free Software Foundation, either version 2, or (at your option) any later version.
+ * This program is distributed WITHOUT ANY WARRANTY; without even the implied
+ * warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+ */
 namespace JustOneCX\Plugin\System\JustOneCX\Extension;
 
 defined('_JEXEC') or die;
@@ -46,8 +57,8 @@ final class JustOneCX extends CMSPlugin implements SubscriberInterface
         $document->addScriptOptions('plg_system_justonecx', $config, false);
         $base = 'plg_system_justonecx';
         $assets = $document->getWebAssetManager();
-        $assets->registerAndUseStyle('plg.system.justonecx', $base . '/consent.css', ['version' => '1.0.0']);
+        $assets->registerAndUseStyle('plg.system.justonecx', $base . '/consent.css', ['version' => '1.0.1']);
         $assets->registerAndUseScript('plg.system.justonecx', $base . '/adapter.js',
-            ['version' => '1.0.0'], ['defer' => true], ['core']);
+            ['version' => '1.0.1'], ['defer' => true], ['core']);
     }
 }

@@ -4,8 +4,10 @@ from pathlib import Path
 from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 from hashlib import sha256,sha384,sha512
 import re
+import xml.etree.ElementTree as ET
 root=Path(__file__).parent
-out=root/'dist/justonecx-1.0.0.zip'
+version=ET.parse(root/'extension/justonecx.xml').find('version').text
+out=root/f'dist/justonecx-{version}.zip'
 out.parent.mkdir(exist_ok=True)
 with ZipFile(out,'w',compression=ZIP_DEFLATED,compresslevel=9) as z:
     for f in sorted((root/'extension').rglob('*')):

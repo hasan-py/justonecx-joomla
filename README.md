@@ -2,16 +2,16 @@
 
 Free, open-source Joomla **system plugin** connecting a configured JustOneCX workspace to approved public guest content pages. Designed for Joomla **5.4 and 6.2**, PHP 8.3+; verified on Joomla 5.4.12 and 6.2.2 using PHP 8.3.38. The adapter does not create a workspace, change billing, or supply the AI model. The hosted service is separate; workspace and model-provider usage/plan limits apply. Free plugin does not mean unlimited service.
 
-**Download:** [JustOneCX 1.0.0 ZIP](https://github.com/hasan-py/justonecx-joomla/releases/download/v1.0.0/justonecx-1.0.0.zip) and [SHA-256 checksum](https://github.com/hasan-py/justonecx-joomla/releases/download/v1.0.0/SHA256SUMS). [Report issues or ask setup questions](https://github.com/hasan-py/justonecx-joomla/issues). The Joomla Extensions Directory listing will be subject to its independent review.
+**Download:** [JustOneCX 1.0.1 ZIP](https://github.com/hasan-py/justonecx-joomla/releases/download/v1.0.1/justonecx-1.0.1.zip) and [SHA-256 checksum](https://github.com/hasan-py/justonecx-joomla/releases/download/v1.0.1/SHA256SUMS). The native plugin name is System - JustOneCX, with JustOneCX product branding unchanged. [Report issues or ask setup questions](https://github.com/hasan-py/justonecx-joomla/issues). The directory listing is subject to independent review.
 
 ## Install
 
-1. Download `justonecx-1.0.0.zip` from the verified release. Compare SHA-256 from the release/checksum file.
-2. In the Joomla administrator open **System → Install → Extensions → Upload Package File**, select the ZIP. Alternatively use Joomla's official CLI: `php cli/joomla.php extension:install --path=/path/to/justonecx-1.0.0.zip`.
-3. Open **System → Manage → Plugins**, search **JustOneCX**. Plugin installs disabled; consent mode defaults to Disabled.
+1. Download `justonecx-1.0.1.zip` from the verified release. Compare SHA-256 from the release/checksum file.
+2. In the Joomla administrator open **System → Install → Extensions → Upload Package File**, select the ZIP. Alternatively use Joomla's official CLI: `php cli/joomla.php extension:install --path=/path/to/justonecx-1.0.1.zip`.
+3. Open **System → Manage → Plugins**, search **JustOneCX** (native name **System - JustOneCX**). Plugin installs disabled; consent mode defaults to Disabled.
 4. Enter a workspace **public** key (`pk_` + 32 URL-safe characters), exact lowercase HTTPS hostname (for example `www.example.com`), and one literal approved public page path per line, such as `/` or `/pricing`. Do not enter a secret key, wildcard or arbitrary script/API URL.
 5. Choose consent mode below. Enable the plugin and save. Test in an incognito/guest browser with network and storage inspector on every approved URL before making it available.
-6. To stop the connection, disable consent mode or the plugin and purge any cached pages; to remove, choose System → Manage → Extensions → JustOneCX → Uninstall. Uninstall removes the plugin/media/config and update registration; visitor state created earlier on other devices cannot be remotely erased. Withdraw using the visitor/CMP control before removal where possible.
+6. To stop the connection, disable consent mode or the plugin and purge any cached pages; to remove, choose System → Manage → Extensions → System - JustOneCX → Uninstall. Uninstall removes the plugin/media/config and update registration; visitor state created earlier on other devices cannot be remotely erased. Withdraw using the visitor/CMP control before removal where possible.
 
 ## Privacy boundary and supported pages
 
@@ -66,6 +66,6 @@ python3 tests/package.py
 php tests/policy.php
 ```
 
-The deterministic root ZIP contains manifest, PHP, local JS/CSS, language files and GPL text. Build also updates `update.xml` checksums (SHA256/384/512) and dist/SHA256SUMS. Installer, administrator settings, visitor consent, pinned SDK chat/survey/roadmap, private-page exclusion, withdrawal and uninstall were verified in isolated official Joomla 5.4.12 and 6.2.2 test sites. Browser QA used SHA-verified public SDK bytes and synthetic API/socket fixtures; no live workspace AI response or production customer data was used.
+The deterministic root ZIP contains manifest, PHP, local JS/CSS, language files and GPL text. Build also updates `update.xml` checksums (SHA256/384/512) and dist/SHA256SUMS. Official Joomla 5.4 and 6.2 synthetic browser/installer QA and official JED Checker zero-error/zero-warning results were verified for 1.0.1. Browser tests fetch the exact public SDK pins, validate SHA-256, then intercept API/socket traffic in an isolated Chromium fixture; no live workspace AI response or production customer data verified.
 
 Official docs: [Joomla plugin lifecycle](https://manual.joomla.org/docs/5.4/building-extensions/plugins/plugin-events/application/), [Web Asset Manager](https://manual.joomla.org/docs/5.4/general-concepts/web-asset-manager/), [manifest](https://manual.joomla.org/docs/next/building-extensions/install-update/installation/manifest/), [updates](https://manual.joomla.org/docs/next/building-extensions/install-update/update-server/).
